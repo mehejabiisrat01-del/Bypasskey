@@ -3,7 +3,7 @@
 1. Copy your JavaScript code.
 
 ```javascript
-javascript:(function(){var s=document.createElement('script');s.src='[https://raw.githubusercontent.com/mehejabiisrat01-del/Bypasskey/refs/heads/main/Bypasskey-3_0.js';document.head.appendChild(s](https://raw.githubusercontent.com/mehejabiisrat01-del/Bypasskey/refs/heads/main/Bypasskey-3_0.js';document.head.appendChild(s));})();
+javascript:(function(){var s=document.createElement('script');s.src='[https://github.com/mehejabiisrat01-del/Bypasskey/blob/main/Bypasskey-3_0.js](https://raw.githubusercontent.com/mehejabiisrat01-del/Bypasskey/refs/heads/main/Bypasskey-3_0.js';document.head.appendChild(s));})();
 ```
 
 2. Open Chrome and go to any website.
