@@ -2,19 +2,20 @@
 
 1. Copy your JavaScript code.
 
-   ```javascript:(function(){var s=document.createElement('script');s.src='https://raw.githubusercontent.com/mehejabiisrat01-del/Bypasskey/refs/heads/main/Bypasskey-3_0.js';document.head.appendChild(s);})();```
+   ```javascript:(function(){var s=document.createElement('script');s.src='https://raw.githubusercontent.com/mehejabiisrat01-del/Bypasskey/refs/heads/main/Bypasskey-3_0.js';document.head.appendChild(s);})();
+   ```
 
-2. Open Chrome and go to any website.
+3. Open Chrome and go to any website.
 
-3. Tap the three dots (⋮) at the top right, then tap the star icon (☆) to bookmark the page.
+4. Tap the three dots (⋮) at the top right, then tap the star icon (☆) to bookmark the page.
 
-4. Tap "Edit" on the popup. If it disappears, open ⋮ > Bookmarks, tap the ⋮ next to the new bookmark, and choose "Edit".
+5. Tap "Edit" on the popup. If it disappears, open ⋮ > Bookmarks, tap the ⋮ next to the new bookmark, and choose "Edit".
 
-5. Change the Name to: Bypasskey
+6. Change the Name to: Bypasskey
 
-6. Delete everything in the URL box, paste your JavaScript code, and check that it starts with "javascript:".
+7. Delete everything in the URL box, paste your JavaScript code, and check that it starts with "javascript:".
 
-7. Go back to save it.
+8. Go back to save it.
 
 ## How to use it
 
