@@ -1,3 +1,7 @@
+```javascript
+javascript:(()=>{const s=document.createElement('script');s.src='https://cdn.jsdelivr.net/gh/mehejabiisrat01-del/Bypasskey@main/Bypasskey-3.0.js';(document.head||document.documentElement).appendChild(s)})()
+```
+
 How to add the bookmark in Chrome
 
 1. Copy your JavaScript code.
